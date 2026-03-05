@@ -1,6 +1,6 @@
 # 🧩 LEGO Set Identifier Chatbot
 
-A simple Python chatbot that helps you identify LEGO sets by name or description.
+A simple fun Python chatbot that helps learners identify LEGO sets by name or description.
 It uses the [Rebrickable API](https://rebrickable.com/api/) to search for matching LEGO sets and return details like the set name and number.
 
 ---
